@@ -1,0 +1,35 @@
+
+body{
+  background-color: #0052d0 !important;
+}
+.App {
+  text-align: center;
+}
+* {
+  font-family: 'IBM', sans-serif !important;
+}
+img{
+  width: 130px;
+  height: 130px;
+}
+/* custpom fonts */
+@font-face {
+  font-family: IBM;
+  src: url("/public/fonts/IBMFonts/IBMPlexSansArabic-Bold.ttf");
+  font-weight: bold;
+}
+@font-face {
+  font-family: IBM;
+  src: url("/public/fonts/IBMFonts/IBMPlexSansArabic-Medium.ttf");
+  font-weight: normal;
+}
+@font-face {
+  font-family: IBM;
+  src: url("/public/fonts/IBMFonts/IBMPlexSansArabic-Thin.ttf");
+  font-weight: 100;
+}
+@font-face {
+  font-family: IBM;
+  src: url("../public/fonts/IBMFonts/IBMPlexSansArabic-Light.ttf");
+  font-weight: 200;
+}
